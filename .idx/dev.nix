@@ -9,6 +9,8 @@
     pkgs.yarn
     pkgs.nodePackages.pnpm
     pkgs.bun
+    pkgs.python313
+    pkgs.file
   ];
   # Sets environment variables in the workspace
   env = {};
